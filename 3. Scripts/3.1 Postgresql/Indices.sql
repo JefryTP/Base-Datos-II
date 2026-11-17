@@ -1,0 +1,10 @@
+CREATE INDEX ix_vehiculo_transp   ON vehiculo_mudanza(id_transportista);
+CREATE INDEX ix_viaje_cliente     ON viaje_mudanza(id_cliente);
+CREATE INDEX ix_viaje_transp      ON viaje_mudanza(id_transportista);
+CREATE INDEX ix_foto_viaje        ON inventario_foto(id_viaje);
+CREATE INDEX ix_item_foto         ON item_inventario(id_foto);
+CREATE INDEX ix_poliza_viaje      ON poliza_por_viaje(id_viaje);
+CREATE INDEX ix_pago_poliza       ON pago_prima(id_poliza);
+CREATE INDEX ix_reporte_viaje     ON reporte_dano(id_viaje);
+CREATE INDEX ix_reporte_poliza    ON reporte_dano(id_poliza);
+CREATE INDEX ix_danodet_reporte   ON dano_detalle(id_reporte);
